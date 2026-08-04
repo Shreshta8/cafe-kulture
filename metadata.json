@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Kulture",
+  "description": "Premium luxury landing page and interactive dining experience for Cafe Kulture all-day dining café.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

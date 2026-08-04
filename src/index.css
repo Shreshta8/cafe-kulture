@@ -1,0 +1,389 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+    color: #2D2926;
+    background-color: #F9F7F2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+.font-serif-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-serif-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans-manrope {
+  font-family: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.font-sans-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Clean Minimalism Utility Classes */
+.olive-btn {
+  background-color: #5B6348;
+  color: #F9F7F2;
+  transition: all 0.3s ease;
+}
+
+.olive-btn:hover {
+  background-color: #4A513A;
+  transform: translateY(-2px);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 30px -10px rgba(45, 41, 38, 0.08);
+}
+
+.image-mask {
+  border-radius: 120px 120px 0 0;
+}
+
+/* Glassmorphism & Minimalist panels */
+.glass-panel {
+  background: rgba(249, 247, 242, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background: rgba(45, 41, 38, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.subtle-minimal-border {
+  border: 1px solid rgba(45, 41, 38, 0.1);
+}
+
+.subtle-olive-border {
+  border: 1px solid rgba(91, 99, 72, 0.25);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #DED9D1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5B6348;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+/* --- AMBIENT FLOATING LAYER KEYFRAMES --- */
+@keyframes floatDriftA {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translate3d(22px, -28px, 0) rotate(5deg) scale(1.04);
+  }
+  66% {
+    transform: translate3d(-18px, 18px, 0) rotate(-4deg) scale(0.96);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes floatDriftB {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate3d(-30px, -35px, 0) rotate(-8deg) scale(1.06);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes floatStampSway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(4px, -6px, 0) rotate(2deg);
+  }
+}
+
+@keyframes floatLeafSway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg) scale(1);
+  }
+  50% {
+    transform: translate3d(12px, -18px, 0) rotate(4deg) scale(1.03);
+  }
+}
+
+@keyframes floatBotanicalFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.98);
+  }
+  50% {
+    transform: translate3d(-16px, 14px, 0) rotate(-3deg) scale(1.02);
+  }
+}
+
+@keyframes floatSteamRise {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.7);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.12;
+  }
+  80% {
+    opacity: 0.12;
+  }
+  100% {
+    transform: translate3d(12px, -150px, 0) scale(1.3);
+    opacity: 0;
+  }
+}
+
+@keyframes floatDustDrift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.7);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.5;
+  }
+  70% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(45px, -70px, 0) scale(1.2);
+    opacity: 0;
+  }
+}
+
+@keyframes floatSparkleTwinkle {
+  0%, 100% {
+    transform: scale(0.7) rotate(0deg);
+    opacity: 0.08;
+  }
+  50% {
+    transform: scale(1.35) rotate(45deg);
+    opacity: 0.65;
+  }
+}
+
+.animate-drift-a {
+  animation: floatDriftA ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-drift-b {
+  animation: floatDriftB ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-stamp-sway {
+  animation: floatStampSway ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-leaf-sway {
+  animation: floatLeafSway ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-botanical-float {
+  animation: floatBotanicalFloat ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-steam-rise {
+  animation: floatSteamRise ease-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-dust-drift {
+  animation: floatDustDrift ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-sparkle-twinkle {
+  animation: floatSparkleTwinkle ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* --- AMBIENCE ATMOSPHERE KEYFRAMES --- */
+@keyframes rainDropFall {
+  0% {
+    transform: translate3d(0, -10px, 0) scaleY(1);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.35;
+  }
+  90% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(-25px, 105vh, 0) scaleY(1.4);
+    opacity: 0;
+  }
+}
+
+@keyframes goldenRayShift {
+  0% {
+    transform: translate3d(-10%, -10%, 0) rotate(12deg) scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(5%, 5%, 0) rotate(15deg) scale(1.08);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(-10%, -10%, 0) rotate(12deg) scale(1);
+    opacity: 0.25;
+  }
+}
+
+@keyframes eqBarAnim {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 14px;
+  }
+}
+
+.animate-rain-drop {
+  animation: rainDropFall linear infinite;
+  will-change: transform, opacity;
+}
+
+.animate-golden-ray {
+  animation: goldenRayShift 22s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-eq-1 {
+  animation: eqBarAnim 0.8s ease-in-out infinite;
+}
+
+.animate-eq-2 {
+  animation: eqBarAnim 1.1s ease-in-out 0.2s infinite;
+}
+
+.animate-eq-3 {
+  animation: eqBarAnim 0.9s ease-in-out 0.4s infinite;
+}
+
+@keyframes dropletSlideDown {
+  0% {
+    transform: translate3d(0, -30px, 0) scaleY(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(0, 105vh, 0) scaleY(1.4);
+    opacity: 0;
+  }
+}
+
+@keyframes bokehDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(35px, -45px, 0) scale(1.3);
+    opacity: 0.55;
+  }
+}
+
+@keyframes mistFloat {
+  0%, 100% {
+    transform: translate3d(-5%, 0, 0) scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(5%, 20px, 0) scale(1.08);
+    opacity: 0.45;
+  }
+}
+
+.animate-droplet-slide {
+  animation: dropletSlideDown linear infinite;
+  will-change: transform, opacity;
+}
+
+.animate-bokeh-drift {
+  animation: bokehDrift ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-mist-float {
+  animation: mistFloat 18s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes beanRotateSlow {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes steamPulseSlow {
+  0%, 100% {
+    opacity: 0.15;
+    transform: translateY(0px) scale(0.95);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translateY(-4px) scale(1.05);
+  }
+}
+
+.animate-bean-rotate {
+  animation: beanRotateSlow 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-steam-pulse {
+  animation: steamPulseSlow 5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+
